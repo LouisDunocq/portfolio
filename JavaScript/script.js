@@ -16,6 +16,8 @@ const traductions = {
         accueilDescription : "Je développe des projets pour explorer de nouvelles technologies et donner vie à mes idées. Curieux de nature, j'aime expérimenter, apprendre et concrétiser ce que j'imagine.",
         boutonPrincipal : "Découvrir mes projets ↓",
         boutonSecondaire : "Me contacter",
+        boutonLienGit : "Voir le projet sur GitHub ↗",
+        boutonLienProjet : "Tester le projet →",
 
         // à propos
         AProposP : "Pour en savoir plus",
@@ -63,15 +65,22 @@ const traductions = {
         ongletPP : "Projets personnels",
         ongletPS : "Projets scolaires",
         // Projets perso
-        vocalstreamDescription : "Un lecteur musical développé en Java et JavaFX autour de l'univers Vocaloid, avec pour objectif de proposer une expérience d'écoute personnalisée.",
+        lofiInstantDescription : "[En cours] LofiInstant est une application web interactives qui permet de créer des ambiances sonores personnalisées en mélangeant différents sons et bruits d'ambiance.",
+        vocalstreamDescription : "[En cours] Un lecteur musical développé en Java et JavaFX autour de l'univers Vocaloid, avec pour objectif de proposer une expérience d'écoute personnalisée.",
         botDiscordDescription : "Un bot Discord développé en JavaScript avec discord.js, créé pour explorer les commandes interactives, la personnalisation et le développement de fonctionnalités originales.",
         projetsPersoBouton : "Découvrir le projet →",
         // projets scolaire
         PStitre1 : "Fractalens : générateur de fractales",
         PSdescription1 : "Projet réalisé en groupe de quatre en Java, autour de la manipulation des nombres complexes pour générer des fractales et explorer la création d'art fractal.",
         // projets scolaire
-        PStitre2 : "Application de gestion d'un cabinet médical",
-        PSdescription2 : "Création d'une version simplifié d'un logiciel de gestion destiné à un centre de soin dans le cadre d'une SAE en prmière année.",
+        PStitre2 : "Fractalens Concours",
+        PSdescription2 : "Site de concours d'images fractales en Laravel permettant aux utilisateurs via un système de compte de publier leurs farctales.",
+        // projets scolaire
+        PStitre3 : "PacMan",
+        PSdescription3 : "Version simplifié du jeu de PacMan dans le cadre d'un TP en IHM en première année.",
+        // projets scolaire
+        PStitre4 : "Application de gestion d'un cabinet médical",
+        PSdescription4 : "Création d'une version simplifié d'un logiciel de gestion destiné à un centre de soin dans le cadre d'une SAE en première année.",
 
         // Contact
         contact1 : "Restons en contact",
@@ -107,6 +116,8 @@ const traductions = {
         accueilDescription : "I build projects to explore new technologies and bring my ideas to life. Naturally curious, I enjoy experimenting, learning, and turning my ideas into reality.",
         boutonPrincipal : "Discover my projects ↓",
         boutonSecondaire : "Contact me",
+        boutonLienGit : "See the project on GitHub ↗",
+        boutonLienProjet : "Test the project →",
 
         // à propos
         AProposP : "Learn more",
@@ -154,16 +165,24 @@ const traductions = {
         ongletPP : "Personal projects",
         ongletPS : "School projects",
         // Projets perso
-        vocalstreamDescription : "A music player developed with Java and JavaFX, centered around the Vocaloid universe and designed to offer a personalized listening experience.",
+        lofiInstantDescription : "[In progress] LofiInstant is an interactive web application that allows you to create custom sound atmospheres by mixing different sounds and ambient noises.",
+        vocalstreamDescription : "[In progress] A music player developed with Java and JavaFX, centered around the Vocaloid universe and designed to offer a personalized listening experience.",
         botDiscordDescription : "A Discord bot built with JavaScript and discord.js, created to explore interactive commands, customization, and the development of original features.",
         projetsPersoBouton : "Discover the project →",
         // projets scolaire
         PStitre1 : "Fractalens: Fractal Generator",
         PSdescription1 : "A group project developed in Java by a team of four, exploring complex numbers to generate fractals and create fractal art.",
         // projets scolaire
-        PStitre2 : "Medical practice management application",
-        PSdescription2 : "Creation of a simplified version of a management software for a care center as part of a SAE in the first year.",
+        PStitre2 : "Fractalens Concours",
+        PSdescription2 : "Fractal image contest site in Laravel allowing users to post their farctales via an account system.",
+        // projets scolaire
+        PStitre3 : "PacMan",
+        PSdescription3 : "Simplified version of the PacMan game as part of a TP in the first year.",
+        // projets scolaire
+        PStitre4 : "Medical practice management application",
+        PSdescription4 : "Creation of a simplified version of a management software for a care center as part of a SAE in the first year.",
 
+        
         // Contact
         contact1 : "Let's stay in touch",
         contact2 : "A project or an opportunity?",
