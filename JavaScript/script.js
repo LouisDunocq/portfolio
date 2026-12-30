@@ -70,17 +70,23 @@ const traductions = {
         botDiscordDescription : "Un bot Discord développé en JavaScript avec discord.js, créé pour explorer les commandes interactives, la personnalisation et le développement de fonctionnalités originales.",
         projetsPersoBouton : "Découvrir le projet →",
         // projets scolaire
-        PStitre1 : "Fractalens : générateur de fractales",
-        PSdescription1 : "Projet réalisé en groupe de quatre en Java, autour de la manipulation des nombres complexes pour générer des fractales et explorer la création d'art fractal.",
+        PStitreOtakuList : "OtakuList",
+        PSdescriptionOtakuList : "Application web en PHP permettant de gérer et de consulter une liste d'anime. Développé dans le cadre d'un tp en deuxième année, celle ci dispose d'un système de comptes avec gestion de droit et de permissions.",
         // projets scolaire
-        PStitre2 : "Fractalens Concours",
-        PSdescription2 : "Site de concours d'images fractales en Laravel permettant aux utilisateurs via un système de compte de publier leurs farctales.",
+        PStitreSpaceInvaders : "Space Invaders",
+        PSdescriptionSpaceInvaders : "Implémentation du jeu de Space-Invaders en JavaFX. Le projet à été réalisé par groupe de 5 dans le cadre d'un TP en deuxième année de BUT informatique (cours : IHM (Intéraction Homme-Machine)",
         // projets scolaire
-        PStitre3 : "PacMan",
-        PSdescription3 : "Version simplifié du jeu de PacMan dans le cadre d'un TP en IHM en première année.",
+        PStitreFractalens : "Fractalens : générateur de fractales",
+        PSdescriptionFractalens : "Projet réalisé en groupe de quatre en Java, autour de la manipulation des nombres complexes pour générer des fractales et explorer la création d'art fractal.",
         // projets scolaire
-        PStitre4 : "Application de gestion d'un cabinet médical",
-        PSdescription4 : "Création d'une version simplifié d'un logiciel de gestion destiné à un centre de soin dans le cadre d'une SAE en première année.",
+        PStitreFractalensConcours : "Fractalens Concours",
+        PSdescriptionFractalensConcours : "Site de concours d'images fractales en Laravel permettant aux utilisateurs via un système de compte de publier leurs farctales.",
+        // projets scolaire
+        PStitrePacman : "PacMan",
+        PSdescriptionPacman : "Version simplifié du jeu de PacMan dans le cadre d'un TP en IHM en première année.",
+        // projets scolaire
+        PStitreCabinetMedical : "Application de gestion d'un cabinet médical",
+        PSdescriptionCabinetMedical : "Création d'une version simplifié d'un logiciel de gestion destiné à un centre de soin dans le cadre d'une SAE en première année.",
 
         // Contact
         contact1 : "Restons en contact",
@@ -170,17 +176,23 @@ const traductions = {
         botDiscordDescription : "A Discord bot built with JavaScript and discord.js, created to explore interactive commands, customization, and the development of original features.",
         projetsPersoBouton : "Discover the project →",
         // projets scolaire
-        PStitre1 : "Fractalens: Fractal Generator",
-        PSdescription1 : "A group project developed in Java by a team of four, exploring complex numbers to generate fractals and create fractal art.",
+        PStitreOtakuList : "OtakuList",
+        PSdescriptionOtakuList : "PHP web application allowing you to manage and consult a list of anime. Developed as part of a TP in the second year, it has an account system with rights and permission management.",
         // projets scolaire
-        PStitre2 : "Fractalens Concours",
-        PSdescription2 : "Fractal image contest site in Laravel allowing users to post their farctales via an account system.",
+        PStitreSpaceInvaders : "Space Invaders",
+        PSdescriptionSpaceInvaders : "Implementation of the Space-Invaders game in JavaFX. The project was carried out in groups of 5 as part of TP in the second year (in HMI (Human-Machine Interaction))",
         // projets scolaire
-        PStitre3 : "PacMan",
-        PSdescription3 : "Simplified version of the PacMan game as part of a TP in the first year.",
+        PStitreFractalens : "Fractalens: Fractal Generator",
+        PSdescriptionFractalens : "A group project developed in Java by a team of four, exploring complex numbers to generate fractals and create fractal art.",
         // projets scolaire
-        PStitre4 : "Medical practice management application",
-        PSdescription4 : "Creation of a simplified version of a management software for a care center as part of a SAE in the first year.",
+        PStitreFractalensConcours : "Fractalens Concours",
+        PSdescriptionFractalensConcours : "Fractal image contest site in Laravel allowing users to post their farctales via an account system.",
+        // projets scolaire
+        PStitrePacman : "PacMan",
+        PSdescriptionPacman : "Simplified version of the PacMan game as part of a TP in the first year.",
+        // projets scolaire
+        PStitreCabinetMedical : "Medical practice management application",
+        PSdescriptionCabinetMedical : "Creation of a simplified version of a management software for a care center as part of a SAE in the first year.",
 
         
         // Contact
