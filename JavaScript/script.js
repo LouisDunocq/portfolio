@@ -38,7 +38,7 @@ const traductions = {
         // à propos de mes engagements
         EngagementsTitre1 : "BDE Informatique",
         EngagementsDescription1 : "Lors de ma deuxième année à l'IUT, j'ai rejoint le BDE afin de m'investir davantage dans la vie étudiante. Depuis, je participe à l'organisation d'événements et aux différentes activités qui contribuent à faire vivre l'IUT.",
-        EngagementsDuree2 : "début 2026",
+        EngagementsDuree2 : "7 février 2026",
         EngagementsTitre2 : "Journées portes ouvertes",
         EngagementsDescription2 : "Lors des portes ouvertes, j'accueille et accompagne les familles dans la découverte de l'IUT. Je réponds à leurs questions et leur présente la formation en informatique ainsi que la vie au sein de l'établissement.",
         EngagementsDuree3 : "7 octobre 2026",
@@ -144,7 +144,7 @@ const traductions = {
         // à propos de mes engagements
         EngagementsTitre1 : "BDE Informatique",
         EngagementsDescription1 : "During my second year at the IUT, I joined the BDE to get more involved in campus life. Since then, I’ve been helping organize events and taking part in activities that bring the student community together.",
-        EngagementsDuree2 : "early 2026",
+        EngagementsDuree2 : "February 7 2026",
         EngagementsTitre2 : "Open days",
         EngagementsDescription2 : "During open days, I welcome families and guide them around the IUT. I answer their questions and introduce them to the computer science program and student life at the institution.",
         EngagementsDuree3 : "October 7 2026",
